@@ -1,35 +1,59 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-11",
   "basis": "profile/profile.json 2026-07-08",
   "note": "tier=本命/次点/気分で, fit=適合スコア(A+1.5B+C+D+E+G-2F), cluster=深層核/思弁/情念関係/雰囲気",
   "items": [
     {
       "tier": "本命",
-      "title": "Ever17 -the out of infinity-",
-      "media": "VN/ゲーム",
+      "title": "HELLO WORLD",
+      "media": "アニメ",
       "cluster": "深層核",
-      "fit": 12.0,
+      "fit": 11.0,
       "axes": {
         "A": 2,
         "B": 2,
         "C": 1,
-        "D": 2,
+        "D": 1,
         "E": 2,
         "F": 0,
         "G": 2
       },
-      "why": "海洋テーマパーク「LeMU」に閉じ込められた男女が、浸水と圧壊の迫る中で救出までの数日間を過ごす。閉鎖空間で生まれる小集団の絆と、時間・認識をめぐるSF的な仕掛けが終盤で人物の想いにそのまま接続し、思弁が情緒に奉仕する構造が深層核の中心に重なる。知的密度(G)も高い（Claudeの解釈）。",
-      "facts": "【確定】オリジナル版は2002年8月29日にPS2・ドリームキャストで発売（KID）。MAGES.のリマスター版がNintendo Switch・PS4・Steamで2025年3月6日に発売。",
+      "why": "京都を舞台に、内気な高校生・直実が10年後の自分と組み、同級生の瑠璃を救おうとする。記録された世界・観測と改変というSF的な思弁(E/G)が、一人の少女を守りたい想い(B/A)にそのまま直結する。野崎まど脚本の情報密度も高く、深層核の『思弁が情緒に奉仕する』型に近い（Claudeの解釈）。",
+      "facts": "【確定】劇場アニメ。2019年9月20日公開（東宝配給、98分）。監督は伊藤智彦、脚本は野崎まど、キャラクターデザインは堀口悠紀子。声の出演は北村匠海・松坂桃李・浜辺美波。",
       "sources": [
-        "https://www.famitsu.com/article/202411/25303",
-        "https://www.gamer.ne.jp/news/202411250010/",
-        "https://en.wikipedia.org/wiki/Ever17"
+        "https://anime.eiga.com/program/107450/",
+        "https://movie.jorudan.co.jp/cinema/38543/",
+        "https://www.allcinema.net/cinema/pdf/366465"
       ]
     },
     {
       "tier": "本命",
-      "title": "アリスとテレスのまぼろし工場",
+      "title": "Summer Pockets",
       "media": "アニメ",
+      "cluster": "深層核",
+      "fit": 11.0,
+      "axes": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 1,
+        "F": 0,
+        "G": 1
+      },
+      "why": "離島・鳥白島で過ごすひと夏に、羽依里と島の少女たちの関係が描かれる。島の生活の手触り(C)、夏の終わりの郷愁と喪失(D)、少人数の絆(B)が中心で、終盤は時間と記憶をめぐる設定が家族の想いに結びつく。CLANNAD/Kanonと同じKey系の情念関係を、深層核寄りに傾けた位置づけ（Claudeの解釈）。",
+      "facts": "【確定】Keyの恋愛ADVが原作。TVアニメは2025年4月放送開始（制作feel.、監督 小林智樹、シリーズ構成 大知慶一郎）。2025年8〜9月に4部構成の劇場編集版も上映。",
+      "sources": [
+        "https://www.famitsu.com/article/202406/9353",
+        "https://natalie.mu/comic/news/580002",
+        "https://www.animenewsnetwork.com/news/2024-12-19/summer-pockets-anime-reveals-april-2025-tv-premiere-clean-title-sequence/.219291",
+        "https://anime.eiga.com/program/109995"
+      ]
+    },
+    {
+      "tier": "本命",
+      "title": "CROSS†CHANNEL",
+      "media": "VN/ゲーム",
       "cluster": "深層核",
       "fit": 11.0,
       "axes": {
@@ -41,87 +65,18 @@
         "F": 0,
         "G": 1
       },
-      "why": "製鉄所の事故で時間が止まり、外へ出られなくなった町で、少年・正宗と謎めいた少女・五実、睦実の関係が動き出す。「変わってはいけない」世界という思弁設定が、思春期の恋と喪失の痛みを照らすためにあり、E×D×Bが強く結びつく。制度は背景にとどまり、その運用は主眼ではない（Claudeの解釈）。",
-      "facts": "【確定】劇場アニメ。2023年9月15日公開、原作・監督・脚本は岡田麿里、アニメーション制作はMAPPA（同社初のオリジナル劇場作品）。【未確認】毎日映画コンクールでの受賞は今回裏取りできなかったため記載しない。",
+      "why": "人の消えた街に取り残された放送部員たちが、ループする一週間の中で関係を壊しては結び直す。孤独と他者という思弁(E)が、そのまま人物同士の痛切な関係(A/B)と取り返しのつかなさ(D)として語られる。田中ロミオのシナリオで、語りの密度も高い（Claudeの解釈）。",
+      "facts": "【確定】シナリオは田中ロミオ。原作PC版は2003年にFlyingShineから発売。PS2版（2004年3月18日、KID）、PSP版『〜To all people〜』（2010年2月25日、サイバーフロント）など複数機種に移植。",
       "sources": [
-        "https://eiga.com/movie/95286/",
-        "https://anime.eiga.com/movie/109517/",
-        "https://press.moviewalker.jp/news/article/1152652/"
-      ]
-    },
-    {
-      "tier": "本命",
-      "title": "夏へのトンネル、さよならの出口（八目迷）",
-      "media": "小説",
-      "cluster": "深層核",
-      "fit": 10.0,
-      "axes": {
-        "A": 2,
-        "B": 2,
-        "C": 1,
-        "D": 2,
-        "E": 2,
-        "F": 0,
-        "G": 0
-      },
-      "why": "入ると欲しいものが手に入る代わりに外では時間が過ぎていく「ウラシマトンネル」に、喪失を抱えた少年カオルと転校生あんずが協力して挑む。時間の非対称という思弁が、二人の距離と取り戻せないものへの執着そのものになっている。知的密度は控えめ（Claudeの解釈）。",
-      "facts": "【確定】八目迷のデビュー作。小学館ガガガ文庫刊、第13回小学館ライトノベル大賞でガガガ賞と審査員特別賞をダブル受賞。2022年9月9日に劇場アニメ版（CLAP制作）が公開され、2023年のアヌシー国際アニメーション映画祭でポール・グリモー賞を受賞。",
-      "sources": [
-        "https://eiga.com/movie/96314/",
-        "https://anime.eiga.com/program/109938/",
-        "https://www.famitsu.com/news/202207/12268197.html"
-      ]
-    },
-    {
-      "tier": "本命",
-      "title": "三日間の幸福（三秋縋）",
-      "media": "小説",
-      "cluster": "深層核",
-      "fit": 10.0,
-      "axes": {
-        "A": 2,
-        "B": 2,
-        "C": 1,
-        "D": 2,
-        "E": 2,
-        "F": 0,
-        "G": 0
-      },
-      "why": "寿命を売り払い、残りわずかとなった青年と、その最後の日々を見張る監視員の少女ミヤギ。寿命の売買という思弁設定が、二人きりの関係と残り時間の喪失感を際立たせる。親密さ(B)と余韻(D)の比重が大きい（Claudeの解釈）。",
-      "facts": "【確定】KADOKAWA メディアワークス文庫、2013年12月25日発売（ISBN 9784048661690）。",
-      "sources": [
-        "https://www.kadokawa.co.jp/product/311978700000/",
-        "https://www.kinokuniya.co.jp/f/dsg-01-9784048661690",
-        "https://ndlsearch.ndl.go.jp/en/books/R100000002-I025076845"
+        "https://game.watch.impress.co.jp/docs/news/329624.html",
+        "https://www.4gamer.net/games/101/G010133/",
+        "https://game.watch.impress.co.jp/docs/news/418300.html"
       ]
     },
     {
       "tier": "次点",
-      "title": "とんがり帽子のアトリエ（白浜鴎）",
-      "media": "マンガ",
-      "cluster": "深層核",
-      "fit": 10.0,
-      "axes": {
-        "A": 1,
-        "B": 2,
-        "C": 2,
-        "D": 1,
-        "E": 1,
-        "F": 0,
-        "G": 2
-      },
-      "why": "魔法使いに憧れる少女ココが、「描く」ことで発動する魔法の秘密に触れ、師キーフリーと弟子仲間たちのもとで学ぶ。魔法陣の体系という緻密な設定が、師弟や仲間の絆と、ココが背負う喪失に結びつく。世界の手触り(C)と知的密度(G)が高い（Claudeの解釈）。",
-      "facts": "【確定】講談社「モーニング・ツー」連載中。TVアニメ（制作BUG FILMS、監督・渡辺歩）が2026年4月6日から放送され、最終第13話の放送後に第2期の製作が発表された。【未確認】第2期の放送時期。",
-      "sources": [
-        "https://anime.eiga.com/program/110191/",
-        "https://koubo.jp/article/61694",
-        "https://natalie.mu/comic/anime/1103"
-      ]
-    },
-    {
-      "tier": "次点",
-      "title": "光が死んだ夏（モクモクれん）",
-      "media": "マンガ",
+      "title": "平家物語（TVアニメ）",
+      "media": "アニメ",
       "cluster": "情念関係",
       "fit": 10.0,
       "axes": {
@@ -133,18 +88,18 @@
         "F": 0,
         "G": 1
       },
-      "why": "山あいの村で、幼なじみの光が「光ではない何か」に入れ替わっていると気づきながら、よしきはそれと共に過ごし続ける。二人の執着に近い関係(B)と、失った光への喪失(D)が物語の芯で、怪異の設定はその情緒に奉仕している（Claudeの解釈）。",
-      "facts": "【確定】KADOKAWA「ヤングエースUP」で連載中。TVアニメ第1期は2025年7月5日から日本テレビ系で放送（Netflix・ABEMAでも配信）、2025年9月29日に第2期の製作を発表。【未確認】第2期の放送時期。",
+      "why": "未来が見える琵琶法師の少女びわが平家一門に寄り添い、その栄華と没落を見届ける。権力闘争は背景で、主眼は重盛ら家族との絆(B)と滅びゆくものへの哀惜(D)にある。『見えてしまう』設定は運命を受け入れる情緒のために置かれている。F(最適化)は低い（Claudeの解釈）。",
+      "facts": "【確定】TVアニメ。2022年1〜3月にフジテレビ「+Ultra」枠ほかで放送（FODで先行配信）。監督 山田尚子、脚本 吉田玲子、キャラクター原案 高野文子、制作 サイエンスSARU。古川日出男訳が底本。",
       "sources": [
-        "https://anime.eiga.com/program/112284/",
-        "https://times.abema.tv/articles/-/10169156",
-        "https://natalie.mu/comic/news/626274"
+        "https://anime.eiga.com/program/109653/",
+        "https://www.famitsu.com/news/202109/03232462.html",
+        "https://av.watch.impress.co.jp/docs/news/1348327.html"
       ]
     },
     {
       "tier": "次点",
-      "title": "環と周（よしながふみ）",
-      "media": "マンガ",
+      "title": "さよならの朝に約束の花をかざろう",
+      "media": "アニメ",
       "cluster": "情念関係",
       "fit": 9.0,
       "axes": {
@@ -156,35 +111,82 @@
         "F": 0,
         "G": 0
       },
-      "why": "時代も立場も違う「環」と「周」という二人が、生まれ変わるように何度も巡り会うオムニバス。各話の二人の関係(B)の密度が高く、時代をまたいで巡る構成が余韻(D)を生む。思弁は控えめで、静かな情緒に寄った一冊（Claudeの解釈）。",
-      "facts": "【確定】集英社（マーガレットコミックス）、全1巻。『このマンガがすごい!2025』オンナ編1位。【未確認】単行本の正確な発売日は出典間で食い違うため記載しない。",
+      "why": "数百年を生きる種族の少女マキアが、人間の赤子エリアルを拾って育てる。寿命の非対称という設定が、親子の絆(B)と、先に去っていく者を見送る喪失(D)に結びつく。思弁より情念の比重が大きい（Claudeの解釈）。",
+      "facts": "【確定】劇場アニメ。2018年2月24日公開（115分、配給ショウゲート）。岡田麿里の初監督作（脚本も担当）、アニメーション制作 P.A.WORKS。",
       "sources": [
-        "https://toyokeizai.net/articles/-/845316",
-        "https://www.hmv.co.jp/news/article/241213167/",
-        "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=29248"
+        "https://eiga.com/movie/87420",
+        "https://anime.eiga.com/movie/106325/",
+        "https://av.watch.impress.co.jp/docs/news/entaclip/1106426.html"
+      ]
+    },
+    {
+      "tier": "次点",
+      "title": "アイの歌声を聴かせて",
+      "media": "アニメ",
+      "cluster": "思弁",
+      "fit": 9.0,
+      "axes": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 1,
+        "E": 2,
+        "F": 0,
+        "G": 1
+      },
+      "why": "試験中のAI・シオンが転校生として送り込まれ、孤立していたサトミと周囲の生徒たちを変えていく。『AIは人を幸せにできるか』という思弁(E)が、友情とつながり(B)の物語として表に出る。喪失は控えめで明るい（Claudeの解釈）。",
+      "facts": "【確定】劇場アニメ。2021年10月29日公開（108分、配給 松竹、制作 J.C.STAFF）。原作・脚本・監督は吉浦康裕。第45回日本アカデミー賞 優秀アニメーション作品賞。",
+      "sources": [
+        "https://eiga.com/movie/93749",
+        "https://anime.eiga.com/program/108879/",
+        "https://en.wikipedia.org/wiki/Sing_a_Bit_of_Harmony"
       ]
     },
     {
       "tier": "気分",
-      "title": "ルックバック",
+      "title": "この世界の片隅に",
       "media": "アニメ",
-      "cluster": "情念関係",
+      "cluster": "雰囲気",
       "fit": 9.0,
       "axes": {
-        "A": 2,
+        "A": 1,
         "B": 2,
         "C": 2,
         "D": 2,
         "E": 0,
         "F": 0,
-        "G": 0
+        "G": 1
       },
-      "why": "漫画を描くことに打ち込む藤野と京本の二人が、互いに刺激し合いながら創作の道を歩む58分の中編。「描く」生活の手触り(C)と二人の絆(B)、そして取り返しのつかない喪失(D)が凝縮されている。思弁要素は薄い（Claudeの解釈）。",
-      "facts": "【確定】劇場アニメ。2024年6月28日公開（58分）。原作は藤本タツキの読み切り（2021年7月「少年ジャンプ+」掲載）、監督・脚本は押山清高、制作スタジオドリアン。第48回日本アカデミー賞 最優秀アニメーション作品賞を受賞。",
+      "why": "戦時下の呉に嫁いだすずの日々を、料理や裁縫など暮らしの細部(C)とともに描く。家族との絆(B)と、日常が少しずつ奪われていく喪失(D)が静かに重なる。思弁の要素はない（Claudeの解釈）。",
+      "facts": "【確定】劇場アニメ（原作 こうの史代、監督 片渕須直）。2016年公開。第40回日本アカデミー賞 最優秀アニメーション作品賞、キネマ旬報ベスト・テン日本映画第1位。",
       "sources": [
-        "https://eiga.com/movie/101249/",
-        "https://www.crank-in.net/movietitle/248066",
-        "https://www.famitsu.com/news/202402/14334415.html"
+        "https://press.moviewalker.jp/news/article/102535/",
+        "https://realsound.jp/movie/2017/03/post-4279.html",
+        "https://eiga.com/news/20170303/32/"
+      ]
+    },
+    {
+      "tier": "気分",
+      "title": "999号室",
+      "media": "マンガ",
+      "cluster": "雰囲気",
+      "fit": 9.0,
+      "axes": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 1,
+        "E": 1,
+        "F": 0,
+        "G": 1
+      },
+      "why": "異形の住人が暮らす巨大集合住宅で、配達員の青年1871号が相棒と手紙を届けて回る。九龍城砦を思わせる不穏な異日常の手触り(C)と相棒との関係(B)が軸で、一話ごとに住人の事情が見えてくる。九龍ジェネリックロマンスや少女終末旅行が好きなら試す価値あり。まだ1巻のため軸の当てはめは暫定（Claudeの解釈）。",
+      "facts": "【確定】南賀なんの連載デビュー作。「月刊!スピリッツ」（小学館）2026年1月号から連載、単行本1巻は2026年5月12日発売。『このマンガがすごい!2027』オトコ編1位（宝島社、2026年12月9日発表）。",
+      "sources": [
+        "https://news.denfaminicogamer.jp/news/261209n",
+        "https://otakukart.com/dec-11-kono-manga-ga-sugoi-2027-reveals-its-top-20-manga-rankings-for-men-and-women-room-999-and-fumi-yoshinagas-talent-take-first-place/",
+        "https://natalie.mu/comic/news/list/artist_id/144714",
+        "https://mangapedia.com/999%E5%8F%B7%E5%AE%A4-0r77j7y3u"
       ]
     }
   ]
