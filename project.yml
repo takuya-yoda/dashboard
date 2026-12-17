@@ -8,6 +8,7 @@ started: 2026-07-09   # 立項日 YYYY-MM-DD．移行物は最古ファイルの
 deadline:
   initial:                 # 着手時の期日．以後変えない
   current:                 # 現在の期日．変更理由は commit メッセージに
+  next:                    # next（次の一手）の期日 YYYY-MM-DD．一手を替えたら直す
 next: 月 1 回「始める」で正本を追従．週次 run の結果を時々確認   # 次の一手．1 行の要約のみ．詳細は束内の TODO.md
 from:
   topics: []               # 引き継いだ 20_Resources の話題 ID
