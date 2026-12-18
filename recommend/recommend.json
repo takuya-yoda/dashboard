@@ -1,83 +1,105 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-18",
   "basis": "profile/profile.json 2026-07-08",
   "note": "tier=本命/次点/気分で, fit=適合スコア(A+1.5B+C+D+E+G-2F), cluster=深層核/思弁/情念関係/雰囲気",
   "items": [
     {
       "tier": "本命",
-      "title": "HELLO WORLD",
+      "title": "ノエイン もうひとりの君へ",
       "media": "アニメ",
+      "cluster": "深層核",
+      "fit": 12.0,
+      "axes": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 2,
+        "E": 2,
+        "F": 0,
+        "G": 2
+      },
+      "why": "函館の夏休みを過ごす小学生ハルカとユウの前に、15年後のありえた未来からユウの成れの果て・カラスが現れる。量子論的な多世界と『観測が未来を確定させる』という思弁(E/G)が、幼馴染を失った者の悔恨と、いま隣にいる相手を守りたい気持ち(B/A/D)にそのまま接続する。子どもの夏×拡張された現実という点で電脳コイルに最も近い型（Claudeの解釈）。",
+      "facts": "【確定】TVアニメ全24話。2005年10月〜2006年3月放送。監督は赤根和樹、アニメーション制作はサテライト。舞台は北海道・函館。",
+      "sources": [
+        "https://www.allcinema.net/cinema/323461",
+        "https://anime.eiga.com/program/101484",
+        "https://www.b-ch.com/titles/425"
+      ]
+    },
+    {
+      "tier": "本命",
+      "title": "銀河の死なない子供たちへ（施川ユウキ）",
+      "media": "マンガ",
       "cluster": "深層核",
       "fit": 11.0,
       "axes": {
         "A": 2,
         "B": 2,
         "C": 1,
+        "D": 2,
+        "E": 2,
+        "F": 0,
+        "G": 1
+      },
+      "why": "人類が滅びた星で、不死の姉弟πとマッキが永遠の日々を過ごし、やがて死ぬことのできる人間の子ミラを育てる。不死と有限という思弁(E)が、三人のごく小さな家族の絆(B)と、見送ること・見送られることの痛み(D/A)として描かれる。上下巻で完結し余韻が強い（Claudeの解釈）。",
+      "facts": "【確定】電撃コミックスNEXT（KADOKAWA）全2巻。上巻2017年9月27日、下巻2018年8月27日発売。下巻に描き下ろしの最終章を収録。",
+      "sources": [
+        "https://www.kadokawa.co.jp/product/321706000099/",
+        "https://www.kadokawa.co.jp/product/321804000617/",
+        "https://ddnavi.com/article/d410921/a/"
+      ]
+    },
+    {
+      "tier": "本命",
+      "title": "アステリズムに花束を 百合SFアンソロジー",
+      "media": "小説",
+      "cluster": "深層核",
+      "fit": 10.0,
+      "axes": {
+        "A": 2,
+        "B": 2,
+        "C": 0,
         "D": 1,
         "E": 2,
         "F": 0,
         "G": 2
       },
-      "why": "京都を舞台に、内気な高校生・直実が10年後の自分と組み、同級生の瑠璃を救おうとする。記録された世界・観測と改変というSF的な思弁(E/G)が、一人の少女を守りたい想い(B/A)にそのまま直結する。野崎まど脚本の情報密度も高く、深層核の『思弁が情緒に奉仕する』型に近い（Claudeの解釈）。",
-      "facts": "【確定】劇場アニメ。2019年9月20日公開（東宝配給、98分）。監督は伊藤智彦、脚本は野崎まど、キャラクターデザインは堀口悠紀子。声の出演は北村匠海・松坂桃李・浜辺美波。",
+      "why": "二人の関係性を核にしたSF短編9作を集めたアンソロジー。言語学・知能・宇宙漁業などの高密度な思弁(E/G)が、どの作品でも『彼女と彼女』の感情(B/A)を語るために使われており、秘封倶楽部的な『二人の少女×思弁』に直球で当たる。既推薦の伴名練・宮澤伊織の系譜を一冊で辿れる（Claudeの解釈）。",
+      "facts": "【確定】ハヤカワ文庫JA、2019年6月20日刊（早川書房）。収録は宮澤伊織・森田季節・今井哲也・草野原々・伴名練・南木義隆・櫻木みわ×麦原遼・陸秋槎・小川一水の全9編。",
       "sources": [
-        "https://anime.eiga.com/program/107450/",
-        "https://movie.jorudan.co.jp/cinema/38543/",
-        "https://www.allcinema.net/cinema/pdf/366465"
-      ]
-    },
-    {
-      "tier": "本命",
-      "title": "Summer Pockets",
-      "media": "アニメ",
-      "cluster": "深層核",
-      "fit": 11.0,
-      "axes": {
-        "A": 2,
-        "B": 2,
-        "C": 2,
-        "D": 2,
-        "E": 1,
-        "F": 0,
-        "G": 1
-      },
-      "why": "離島・鳥白島で過ごすひと夏に、羽依里と島の少女たちの関係が描かれる。島の生活の手触り(C)、夏の終わりの郷愁と喪失(D)、少人数の絆(B)が中心で、終盤は時間と記憶をめぐる設定が家族の想いに結びつく。CLANNAD/Kanonと同じKey系の情念関係を、深層核寄りに傾けた位置づけ（Claudeの解釈）。",
-      "facts": "【確定】Keyの恋愛ADVが原作。TVアニメは2025年4月放送開始（制作feel.、監督 小林智樹、シリーズ構成 大知慶一郎）。2025年8〜9月に4部構成の劇場編集版も上映。",
-      "sources": [
-        "https://www.famitsu.com/article/202406/9353",
-        "https://natalie.mu/comic/news/580002",
-        "https://www.animenewsnetwork.com/news/2024-12-19/summer-pockets-anime-reveals-april-2025-tv-premiere-clean-title-sequence/.219291",
-        "https://anime.eiga.com/program/109995"
-      ]
-    },
-    {
-      "tier": "本命",
-      "title": "CROSS†CHANNEL",
-      "media": "VN/ゲーム",
-      "cluster": "深層核",
-      "fit": 11.0,
-      "axes": {
-        "A": 2,
-        "B": 2,
-        "C": 1,
-        "D": 2,
-        "E": 2,
-        "F": 0,
-        "G": 1
-      },
-      "why": "人の消えた街に取り残された放送部員たちが、ループする一週間の中で関係を壊しては結び直す。孤独と他者という思弁(E)が、そのまま人物同士の痛切な関係(A/B)と取り返しのつかなさ(D)として語られる。田中ロミオのシナリオで、語りの密度も高い（Claudeの解釈）。",
-      "facts": "【確定】シナリオは田中ロミオ。原作PC版は2003年にFlyingShineから発売。PS2版（2004年3月18日、KID）、PSP版『〜To all people〜』（2010年2月25日、サイバーフロント）など複数機種に移植。",
-      "sources": [
-        "https://game.watch.impress.co.jp/docs/news/329624.html",
-        "https://www.4gamer.net/games/101/G010133/",
-        "https://game.watch.impress.co.jp/docs/news/418300.html"
+        "https://www.kinokuniya.co.jp/f/dsg-01-9784150313838",
+        "https://kai-you.net/article/65270",
+        "https://bookmeter.com/books/13792467"
       ]
     },
     {
       "tier": "次点",
-      "title": "平家物語（TVアニメ）",
+      "title": "ツインスター・サイクロン・ランナウェイ（小川一水）",
+      "media": "小説",
+      "cluster": "深層核",
+      "fit": 10.0,
+      "axes": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 0,
+        "E": 2,
+        "F": 0,
+        "G": 2
+      },
+      "why": "巨大ガス惑星で『礎柱船』を操り魚を獲る漁師テラと、家出少女ダイオードの女性二人組の物語。男女の夫婦でなければ漁に出られない社会の決まりは乗り越える壁として置かれ、主眼は制度運用ではなく二人の関係(B/A)。ガス惑星の生態や船の変形といったハードSFの情報量(G/E)が二人の息の合い方として表現される。喪失の色は薄く、明るく前進する読み味（Claudeの解釈）。",
+      "facts": "【確定】ハヤカワ文庫JA 1421、2020年3月刊（早川書房）。『アステリズムに花束を』収録の同名短編を長編化したもの。続刊あり。",
+      "sources": [
+        "https://ndlsearch.ndl.go.jp/en/books/R100000002-I030295047",
+        "https://kai-you.net/article/72481",
+        "https://www.hanmoto.com/bd/isbn/9784150314217"
+      ]
+    },
+    {
+      "tier": "次点",
+      "title": "ATRI -My Dear Moments-",
       "media": "アニメ",
-      "cluster": "情念関係",
+      "cluster": "深層核",
       "fit": 10.0,
       "axes": {
         "A": 2,
@@ -88,105 +110,58 @@
         "F": 0,
         "G": 1
       },
-      "why": "未来が見える琵琶法師の少女びわが平家一門に寄り添い、その栄華と没落を見届ける。権力闘争は背景で、主眼は重盛ら家族との絆(B)と滅びゆくものへの哀惜(D)にある。『見えてしまう』設定は運命を受け入れる情緒のために置かれている。F(最適化)は低い（Claudeの解釈）。",
-      "facts": "【確定】TVアニメ。2022年1〜3月にフジテレビ「+Ultra」枠ほかで放送（FODで先行配信）。監督 山田尚子、脚本 吉田玲子、キャラクター原案 高野文子、制作 サイエンスSARU。古川日出男訳が底本。",
+      "why": "海面上昇で沈みゆく町で、片脚を失った少年が海底から引き揚げたロボットの少女アトリとひと夏を過ごす。機械に心はあるかという問い(E)は二人の関係(B)のためにあり、終わりの決まった時間の郷愁(D)が全編を覆う。planetarian・終のステラの系譜（Claudeの解釈）。",
+      "facts": "【確定】原作はANIPLEX.EXE第1弾のノベルゲーム（2020年6月発売）。TVアニメは2024年7月13日〜10月5日放送、アニメーション制作TROYCA、監督は加藤誠、シリーズ構成は花田十輝。",
       "sources": [
-        "https://anime.eiga.com/program/109653/",
-        "https://www.famitsu.com/news/202109/03232462.html",
-        "https://av.watch.impress.co.jp/docs/news/1348327.html"
+        "https://www.allcinema.net/cinema/pdf/384950",
+        "https://anime.eiga.com/program/110687/",
+        "https://dengekionline.com/article/202407/9978"
       ]
     },
     {
       "tier": "次点",
-      "title": "さよならの朝に約束の花をかざろう",
+      "title": "serial experiments lain",
       "media": "アニメ",
-      "cluster": "情念関係",
-      "fit": 9.0,
+      "cluster": "思弁",
+      "fit": 7.5,
       "axes": {
-        "A": 2,
-        "B": 2,
-        "C": 1,
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1,
+        "E": 2,
+        "F": 0,
+        "G": 2
+      },
+      "why": "中学生の玲音が、ネットワーク『ワイヤード』と現実の境界へ沈んでいく。関係性は薄めだが、唯一の友人ありすとの結びつきが終盤の情緒を支える。電脳空間と自己・記憶をめぐる思弁の密度(E/G)は電脳コイルの源流として読める。冷たく難解なので気力のある時向け（Claudeの解釈）。",
+      "facts": "【確定】TVアニメ全13話。1998年7月〜9月にテレビ東京系で放送。監督は中村隆太郎、制作はトライアングルスタッフ。1998年度文化庁メディア芸術祭アニメーション部門 優秀賞。",
+      "sources": [
+        "https://www.bunka.go.jp/j-mediaarts-festival/en/award/single/serial-experiments-lain/index-2.html",
+        "https://www.allcinema.net/cinema/pdf/88879",
+        "https://sf-encyclopedia.com/entry/serial_experiments_lain"
+      ]
+    },
+    {
+      "tier": "気分",
+      "title": "星旅少年（坂月さかな）",
+      "media": "マンガ",
+      "cluster": "雰囲気",
+      "fit": 7.5,
+      "axes": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
         "D": 2,
         "E": 1,
         "F": 0,
         "G": 0
       },
-      "why": "数百年を生きる種族の少女マキアが、人間の赤子エリアルを拾って育てる。寿命の非対称という設定が、親子の絆(B)と、先に去っていく者を見送る喪失(D)に結びつく。思弁より情念の比重が大きい（Claudeの解釈）。",
-      "facts": "【確定】劇場アニメ。2018年2月24日公開（115分、配給ショウゲート）。岡田麿里の初監督作（脚本も担当）、アニメーション制作 P.A.WORKS。",
+      "why": "人々が覚めない眠りにつく星々を、文化の記録係の少年が旅して回る。青一色の静かな画面、宿や食べ物の手触り(C)、消えゆくものを書き留める郷愁(D)が中心。物語の推進力は弱く、少女終末旅行・ヨコハマ買い出し紀行と同じ雰囲気枠として、静かに読みたい夜向け（Claudeの解釈）。",
+      "facts": "【確定】パイ コミックス（パイ インターナショナル）刊。WEB連載からの単行本化で、2巻は2022年9月、3巻は2023年7月、4巻は2024年7月、5巻は2025年2月21日刊行。【未確認】6巻以降の刊行日。",
       "sources": [
-        "https://eiga.com/movie/87420",
-        "https://anime.eiga.com/movie/106325/",
-        "https://av.watch.impress.co.jp/docs/news/entaclip/1106426.html"
-      ]
-    },
-    {
-      "tier": "次点",
-      "title": "アイの歌声を聴かせて",
-      "media": "アニメ",
-      "cluster": "思弁",
-      "fit": 9.0,
-      "axes": {
-        "A": 1,
-        "B": 2,
-        "C": 1,
-        "D": 1,
-        "E": 2,
-        "F": 0,
-        "G": 1
-      },
-      "why": "試験中のAI・シオンが転校生として送り込まれ、孤立していたサトミと周囲の生徒たちを変えていく。『AIは人を幸せにできるか』という思弁(E)が、友情とつながり(B)の物語として表に出る。喪失は控えめで明るい（Claudeの解釈）。",
-      "facts": "【確定】劇場アニメ。2021年10月29日公開（108分、配給 松竹、制作 J.C.STAFF）。原作・脚本・監督は吉浦康裕。第45回日本アカデミー賞 優秀アニメーション作品賞。",
-      "sources": [
-        "https://eiga.com/movie/93749",
-        "https://anime.eiga.com/program/108879/",
-        "https://en.wikipedia.org/wiki/Sing_a_Bit_of_Harmony"
-      ]
-    },
-    {
-      "tier": "気分",
-      "title": "この世界の片隅に",
-      "media": "アニメ",
-      "cluster": "雰囲気",
-      "fit": 9.0,
-      "axes": {
-        "A": 1,
-        "B": 2,
-        "C": 2,
-        "D": 2,
-        "E": 0,
-        "F": 0,
-        "G": 1
-      },
-      "why": "戦時下の呉に嫁いだすずの日々を、料理や裁縫など暮らしの細部(C)とともに描く。家族との絆(B)と、日常が少しずつ奪われていく喪失(D)が静かに重なる。思弁の要素はない（Claudeの解釈）。",
-      "facts": "【確定】劇場アニメ（原作 こうの史代、監督 片渕須直）。2016年公開。第40回日本アカデミー賞 最優秀アニメーション作品賞、キネマ旬報ベスト・テン日本映画第1位。",
-      "sources": [
-        "https://press.moviewalker.jp/news/article/102535/",
-        "https://realsound.jp/movie/2017/03/post-4279.html",
-        "https://eiga.com/news/20170303/32/"
-      ]
-    },
-    {
-      "tier": "気分",
-      "title": "999号室",
-      "media": "マンガ",
-      "cluster": "雰囲気",
-      "fit": 9.0,
-      "axes": {
-        "A": 1,
-        "B": 2,
-        "C": 2,
-        "D": 1,
-        "E": 1,
-        "F": 0,
-        "G": 1
-      },
-      "why": "異形の住人が暮らす巨大集合住宅で、配達員の青年1871号が相棒と手紙を届けて回る。九龍城砦を思わせる不穏な異日常の手触り(C)と相棒との関係(B)が軸で、一話ごとに住人の事情が見えてくる。九龍ジェネリックロマンスや少女終末旅行が好きなら試す価値あり。まだ1巻のため軸の当てはめは暫定（Claudeの解釈）。",
-      "facts": "【確定】南賀なんの連載デビュー作。「月刊!スピリッツ」（小学館）2026年1月号から連載、単行本1巻は2026年5月12日発売。『このマンガがすごい!2027』オトコ編1位（宝島社、2026年12月9日発表）。",
-      "sources": [
-        "https://news.denfaminicogamer.jp/news/261209n",
-        "https://otakukart.com/dec-11-kono-manga-ga-sugoi-2027-reveals-its-top-20-manga-rankings-for-men-and-women-room-999-and-fumi-yoshinagas-talent-take-first-place/",
-        "https://natalie.mu/comic/news/list/artist_id/144714",
-        "https://mangapedia.com/999%E5%8F%B7%E5%AE%A4-0r77j7y3u"
+        "https://www.kinokuniya.co.jp/f/dsg-01-9784756256492",
+        "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032089612",
+        "https://koubo.jp/press-release/prtimes/c12505_r1071"
       ]
     }
   ]
